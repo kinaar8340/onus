@@ -1,0 +1,529 @@
+{
+  "claim": "Model",
+  "name": "Onus",
+  "topology": "hopf_fiber",
+  "winner": "H02",
+  "membrane": {
+    "claim": "Model",
+    "inner_scale": 1.0,
+    "outer_scale": 1.7320508075688772,
+    "outer": "onus",
+    "outer_surface": "helicoid",
+    "outer_state": "open",
+    "inner_counter_twist": "suno",
+    "inner_surface": "catenoid",
+    "inner_state": "closed",
+    "constraint": "onus_open_only_while_suno_closed",
+    "counter_twist": [
+      -0.025,
+      -0.0215
+    ]
+  },
+  "strata": [
+    24,
+    21,
+    18,
+    15,
+    12,
+    9,
+    6,
+    3
+  ],
+  "gauge": {
+    "kappa": 0.8,
+    "omega_L": 0.025,
+    "omega_R": 0.0215,
+    "theta_crit": 5.654866776461628,
+    "ell": 3
+  },
+  "protocol": {
+    "number": 3,
+    "title": "Political Self-Governance and Freely Given Consent Produce Stable and Just Order"
+  },
+  "suno_protocol": {
+    "number": 3,
+    "title": "Political Centralization and Coerced Consent Produce Rigid and Self-Perpetuating Order."
+  },
+  "places": [
+    {
+      "name": "H00",
+      "index": 0,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hopf_image": [
+        0.0,
+        -0.0,
+        1.0
+      ],
+      "eta": 0.0,
+      "xi1": 3.141592653589793,
+      "linking_to_next": 0.0,
+      "stratum": 0
+    },
+    {
+      "name": "H01",
+      "index": 1,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hopf_image": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "eta": 0.0,
+      "xi1": 0.0,
+      "linking_to_next": 0.0,
+      "stratum": 1
+    },
+    {
+      "name": "H02",
+      "index": 2,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.0,
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "hopf_image": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "eta": 0.0,
+      "xi1": -1.5707963267948966,
+      "linking_to_next": 0.0,
+      "stratum": 2
+    },
+    {
+      "name": "H03",
+      "index": 3,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "hopf_image": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "eta": 0.0,
+      "xi1": 1.5707963267948966,
+      "linking_to_next": 0.0,
+      "stratum": 3
+    },
+    {
+      "name": "H04",
+      "index": 4,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "hopf_image": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "eta": 1.5707963267948966,
+      "xi1": 0.0,
+      "linking_to_next": 0.0,
+      "stratum": 4
+    },
+    {
+      "name": "H05",
+      "index": 5,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "hopf_image": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "eta": 1.5707963267948966,
+      "xi1": 0.0,
+      "linking_to_next": 0.0,
+      "stratum": 5
+    },
+    {
+      "name": "H06",
+      "index": 6,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "hopf_image": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "eta": 1.5707963267948966,
+      "xi1": 0.0,
+      "linking_to_next": 0.0,
+      "stratum": 6
+    },
+    {
+      "name": "H07",
+      "index": 7,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "hopf_image": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "eta": 1.5707963267948966,
+      "xi1": 0.0,
+      "linking_to_next": 9.852885421502777e-06,
+      "stratum": 0
+    },
+    {
+      "name": "H08",
+      "index": 8,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -2.356194490192345,
+      "linking_to_next": -1.2114529142226772e-17,
+      "stratum": 1
+    },
+    {
+      "name": "H09",
+      "index": 9,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "hopf_image": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -2.356194490192345,
+      "linking_to_next": -1.2114529142226772e-17,
+      "stratum": 2
+    },
+    {
+      "name": "H10",
+      "index": 10,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        -0.5,
+        0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -2.356194490192345,
+      "linking_to_next": -1.2114529142226772e-17,
+      "stratum": 3
+    },
+    {
+      "name": "H11",
+      "index": 11,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        -0.5,
+        0.5,
+        0.5
+      ],
+      "hopf_image": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -2.356194490192345,
+      "linking_to_next": -4.244880922526178e-18,
+      "stratum": 4
+    },
+    {
+      "name": "H12",
+      "index": 12,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        0.5,
+        -0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 2.356194490192345,
+      "linking_to_next": 1.2114529142226772e-17,
+      "stratum": 5
+    },
+    {
+      "name": "H13",
+      "index": 13,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5
+      ],
+      "hopf_image": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 2.356194490192345,
+      "linking_to_next": 1.2114529142226772e-17,
+      "stratum": 6
+    },
+    {
+      "name": "H14",
+      "index": 14,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        0.5,
+        0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 2.356194490192345,
+      "linking_to_next": 1.2114529142226772e-17,
+      "stratum": 0
+    },
+    {
+      "name": "H15",
+      "index": 15,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        -0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "hopf_image": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 2.356194490192345,
+      "linking_to_next": 2.114996767815701e-33,
+      "stratum": 1
+    },
+    {
+      "name": "H16",
+      "index": 16,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -0.7853981633974483,
+      "linking_to_next": -1.2114529142226777e-17,
+      "stratum": 2
+    },
+    {
+      "name": "H17",
+      "index": 17,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "hopf_image": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -0.7853981633974483,
+      "linking_to_next": -1.2114529142226777e-17,
+      "stratum": 3
+    },
+    {
+      "name": "H18",
+      "index": 18,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -0.7853981633974483,
+      "linking_to_next": -1.2114529142226777e-17,
+      "stratum": 4
+    },
+    {
+      "name": "H19",
+      "index": 19,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        -0.5,
+        0.5,
+        0.5
+      ],
+      "hopf_image": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": -0.7853981633974483,
+      "linking_to_next": -7.816792918310401e-18,
+      "stratum": 5
+    },
+    {
+      "name": "H20",
+      "index": 20,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        0.5,
+        -0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 0.7853981633974483,
+      "linking_to_next": 1.2114529142226777e-17,
+      "stratum": 6
+    },
+    {
+      "name": "H21",
+      "index": 21,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        0.5,
+        -0.5,
+        0.5
+      ],
+      "hopf_image": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 0.7853981633974483,
+      "linking_to_next": 1.2114529142226777e-17,
+      "stratum": 0
+    },
+    {
+      "name": "H22",
+      "index": 22,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        -0.5
+      ],
+      "hopf_image": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 0.7853981633974483,
+      "linking_to_next": 1.2114529142226777e-17,
+      "stratum": 1
+    },
+    {
+      "name": "H23",
+      "index": 23,
+      "kind": "hopf_fiber",
+      "quaternion": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "hopf_image": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "eta": 0.7853981633974483,
+      "xi1": 0.7853981633974483,
+      "linking_to_next": 0.0,
+      "stratum": 2
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Baked QVPIC checkpoint. Larger than GitHub's 100 MB file limit.
+# `python -m onus` writes it again.
+artifacts/conduit.pt
